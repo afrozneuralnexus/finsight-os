@@ -1,0 +1,19 @@
+# CPU-only PyTorch keeps the install small enough for Streamlit Community Cloud.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+xlrd>=2.0.1
+python-docx>=1.1
+pymupdf>=1.24
+pdfplumber>=0.11
+pytesseract>=0.3.10
+pillow>=10.0
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+duckdb>=1.0
+openai>=1.40

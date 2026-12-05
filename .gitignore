@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.pytest_cache/
+.ipynb_checkpoints/
+*.index
+data/
+outputs/
+finetune/adapter/
+finetune/checkpoints/
+.DS_Store
